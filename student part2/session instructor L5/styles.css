@@ -1,0 +1,25 @@
+body{
+    background-color: darksalmon;
+    font-family:  'Arial Narrow Bold', sans-serif;
+}
+h1{
+    color:rgb(255, 255, 255);
+font-family: cursive;
+}
+nav ul{
+    background-color: linear-gradient(to right, green, lightseagreen);
+    border-style:double;
+    border-color: black;
+    border-width: 10px;
+}
+nav ul li{
+    list-style-type:none;
+    display:inline;
+   margin-right: 10px;
+    margin-left: 10px;
+    color: black;
+}
+nav ul li a{
+    text-decoration: none;
+    color:olive;
+}
